@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NovaHR.Api/NovaHR.Api.csproj" />
+    <Project Path="src/NovaHR.Application/NovaHR.Application.csproj" />
+    <Project Path="src/NovaHR.Domain/NovaHR.Domain.csproj" />
+    <Project Path="src/NovaHR.Infrastructure/NovaHR.Infrastructure.csproj" />
+    <Project Path="src/NovaHR.Shared/NovaHR.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NovaHR.UnitTests/NovaHR.UnitTests.csproj" />
+  </Folder>
+</Solution>

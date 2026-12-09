@@ -1,0 +1,14 @@
+bin/
+obj/
+node_modules/
+dist/
+logs/
+seed.log
+publish/
+
+storage/
+wwwroot/*
+!wwwroot/.gitkeep
+*.user
+*.log
+.DS_Store
